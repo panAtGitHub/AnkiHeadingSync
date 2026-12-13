@@ -119,6 +119,10 @@ Release 中还提供了两个示例文件：
 如果已经存在有效的 `<!--ID: ...-->` 或 `<!--GI: ...-->` 标记，该标记的优先级高于空行截断规则。
 
 
+### 相关阅读
+
+Mandala Grid 桌面开发版的日计划双窗格 — [用 Obsidian 写晨间日记，为什么我把昨天和今天放在一起？](https://duskpan.com/zh/blog/obsidian-morning-journal/?utm_source=github&utm_medium=referral&utm_campaign=anki_heading_sync&utm_content=readme)
+
 ## English
 
 [Plugin overview](https://duskpan.com/plugins/anki-heading-sync/?utm_source=github&utm_medium=referral&utm_campaign=anki_heading_sync&utm_content=readme) · [Flashcard tutorial](https://duskpan.com/blog/turn-obsidian-notes-into-anki-flashcards/?utm_source=github&utm_medium=referral&utm_campaign=anki_heading_sync&utm_content=readme)
@@ -241,3 +245,7 @@ The plugin supports two answer extraction modes.
 - `double-blank-lines`: stop before the first run of 2 or more blank lines unless a valid sync marker is present
 
 If a valid `<!--ID: ...-->` or `<!--GI: ...-->` marker already exists, that marker takes precedence over the blank-line cutoff.
+
+### Related reading
+
+Mandala Grid (desktop development build) — [My Obsidian Morning Journal, Yesterday Beside Today](https://duskpan.com/blog/obsidian-morning-journal/?utm_source=github&utm_medium=referral&utm_campaign=anki_heading_sync&utm_content=readme)
