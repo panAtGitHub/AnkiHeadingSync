@@ -2,6 +2,8 @@
 
 ## 中文
 
+[插件介绍](https://duskpan.com/zh/plugins/anki-heading-sync/?utm_source=github&utm_medium=referral&utm_campaign=anki_heading_sync&utm_content=readme) · [制卡教程](https://duskpan.com/zh/blog/from-making-an-anki-question-card/?utm_source=github&utm_medium=referral&utm_campaign=anki_heading_sync&utm_content=readme)
+
 Anki Heading Sync 是一个 Obsidian 桌面端插件，用来批量地制作 Anki 卡片。
 与其他的制卡插件（如expand to anki插件）最大的不同是：它固定将标题级文字（推荐四级标题）作为问题，以减少烦琐的配置工作。
 用「标题文字」作为问题的好处在于：
@@ -118,6 +120,8 @@ Release 中还提供了两个示例文件：
 
 
 ## English
+
+[Plugin overview](https://duskpan.com/plugins/anki-heading-sync/?utm_source=github&utm_medium=referral&utm_campaign=anki_heading_sync&utm_content=readme) · [Flashcard tutorial](https://duskpan.com/blog/turn-obsidian-notes-into-anki-flashcards/?utm_source=github&utm_medium=referral&utm_campaign=anki_heading_sync&utm_content=readme)
 
 Anki Heading Sync is an Obsidian desktop plugin for creating Anki cards in batches.
 
